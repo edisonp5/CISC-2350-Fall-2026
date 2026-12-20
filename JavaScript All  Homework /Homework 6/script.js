@@ -11,5 +11,12 @@ function capsToFront(word) {
     return capitals + other;
 }
 
-console.log(capsToFront("NewYork"));
-document.getElementById("result").textContent = capsToFront("NewYork");
+function moveCapitals() {
+    let word = document.getElementById("word").value;
+    let result = document.getElementById("result");
+    if (word === "") {
+        result.textContent = "Enter a word.";
+        return;
+    }
+    result.textContent = "Result: " + capsToFront(word);
+}

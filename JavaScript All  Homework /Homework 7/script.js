@@ -4,5 +4,12 @@ function reverseString(sentence) {
     return words.join(" ");
 }
 
-console.log(reverseString("I love New York"));
-document.getElementById("result").textContent = reverseString("I love New York");
+function reverseSentence() {
+    let sentence = document.getElementById("sentence").value.trim();
+    let result = document.getElementById("result");
+    if (sentence === "") {
+        result.textContent = "Enter a sentence.";
+        return;
+    }
+    result.textContent = "Result: " + reverseString(sentence);
+}
