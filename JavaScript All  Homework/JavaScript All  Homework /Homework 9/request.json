@@ -1,0 +1,1 @@
+{"model":"MODEL_ID","max_tokens":300,"messages":[{"role":"user","content":"Return only valid JSON with string fields title, tip, and reason. Give one seasonal landscaping maintenance tip. No Markdown."}]}
